@@ -1,6 +1,6 @@
 ## Use case overview
 
-A corporate todo list facilitates effective workflow management within organizations, enabling tracking of work progress and providing insights into project estimations. Your objective is to develop a web application for this purpose using Angular.
+A todo list application facilitates effective workflow management within organizations, enabling tracking of work progress and providing insights into project estimations. The goal of this project is to develop a web application for this purpose using Angular.
 
 ## Roles
 
